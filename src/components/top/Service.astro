@@ -49,7 +49,7 @@ const tools = [
 
     {tiers.map((tr) => (
       <Fragment>
-      <div class="grid grid-cols-1 md:grid-cols-[minmax(0,300px)_minmax(0,1fr)] gap-8 md:gap-14 pt-11 border-t-2 border-bl-blue">
+      <div class="grid grid-cols-1 md:grid-cols-[minmax(0,300px)_minmax(0,1fr)] gap-8 md:gap-14 pt-11 border-t-2 border-bl-aqua">
         <div class="flex gap-5 items-start">
           <span class="font-garamond text-[56px] leading-[.9] font-normal text-bl-orange">{tr.no}</span>
           <span class="pt-1 font-mincho text-2xl font-medium tracking-[.12em]">{tr.label}</span>
@@ -68,7 +68,7 @@ const tools = [
       {tr.no === '01' && (
         <!-- LINE誘導動画（2026/11/8 追加）。見本はBloom Link自身の宣伝動画。声が入っているので自動では再生しない -->
         <div class="-mt-6 md:-mt-10 bg-bl-card rounded border-t-4 border-bl-orange p-[clamp(24px,4vw,48px)] flex flex-wrap gap-x-[clamp(32px,6vw,72px)] gap-y-8 items-center">
-          <div class="shrink-0 mx-auto w-[260px] h-[380px] rounded-t-[130px] bg-bl-orange relative flex items-end justify-center overflow-hidden">
+          <div class="shrink-0 mx-auto w-[260px] h-[380px] rounded-t-[130px] border-[3px] border-b-0 border-bl-orange relative flex items-end justify-center overflow-hidden">
             <div class="relative w-[188px] h-[340px] rounded-t-[24px] bg-bl-ink px-1.5 pt-1.5">
               <!-- 「試しに見てみる」：押すと声つきで再生。再生中は消え、終わるとまた出る -->
               <button
@@ -93,7 +93,6 @@ const tools = [
                 class="block w-full h-full rounded-t-[18px] object-cover bg-bl-cream"
               ></video>
             </div>
-            <span class="absolute right-3 top-[34px] w-10 h-10 rounded-full bg-bl-blue"></span>
           </div>
           <div class="flex-[1_1_320px] flex flex-col gap-5">
             <span class="self-start text-xs font-bold tracking-[.16em] px-3.5 py-1.5 rounded-full bg-bl-orange text-white">NEW</span>
@@ -111,7 +110,7 @@ const tools = [
       </Fragment>
     ))}
 
-    <div class="flex flex-col gap-10 pt-11 border-t-2 border-bl-blue">
+    <div class="flex flex-col gap-10 pt-11 border-t-2 border-bl-aqua">
       <div class="flex gap-5 items-start">
         <span class="font-garamond text-[56px] leading-[.9] font-normal text-bl-orange">03</span>
         <span class="pt-1 font-mincho text-2xl font-medium tracking-[.12em]">スマホで回す</span>

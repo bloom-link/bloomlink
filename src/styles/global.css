@@ -138,3 +138,10 @@ body {
   overflow-wrap: break-word;
   line-break: strict;
 }
+
+/* やわらかい水色の帯（申し込み・フッター）2026/12 */
+.bl-soft { background-color: #D3E7F0; color: #1E3F55; }
+.bl-soft [class*="text-white"]:not([class^="bg-"]):not([class*=" bg-"]),
+.bl-soft [class*="text-[#"] { color: #1E3F55; }
+.bl-soft [class*="border-white"] { border-color: #9EC9DE; }
+.bl-soft + .bl-soft { border-top: 1px solid #9EC9DE; }

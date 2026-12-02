@@ -12,7 +12,7 @@ const FORM_URL =
   'https://docs.google.com/forms/d/e/1FAIpQLSdGcS_8XJYBhs24_yeaunYVr7l7Rx1rkVDlO2xls7DfjqSNWQ/viewform';
 
 const body = 'm-0 text-[15px] leading-[2.2] text-bl-body font-light';
-const secHead = 'flex gap-6 items-start pt-10 border-t-2 border-bl-blue';
+const secHead = 'flex gap-6 items-start pt-10 border-t-2 border-bl-aqua';
 const secNo = 'font-garamond text-[72px] leading-[.85] text-bl-orange';
 const secTitle = 'm-0 font-mincho text-[clamp(24px,3vw,32px)] leading-[1.6] font-medium tracking-[.1em]';
 
@@ -45,6 +45,12 @@ const smallThings = [
       name="description"
       content="Bloom Linkが、府中の飲食店「るなや」さまと進めてきたLINE構築の制作ストーリー。お一人で回すお店の手間を、どう減らしたかをご紹介します。"
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="制作ストーリー｜るなやさま｜Bloom Link" />
+    <meta property="og:description" content="Bloom Linkが、府中の飲食店「るなや」さまと進めてきたLINE構築の制作ストーリー。お一人で回すお店の手間を、どう減らしたかをご紹介します。" />
+    <meta property="og:url" content="https://bloomlink.bloomlink-01.workers.dev/story/runaya/" />
+    <meta property="og:image" content="https://bloomlink.bloomlink-01.workers.dev/images/ogp.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -80,12 +86,12 @@ const smallThings = [
             <p class="m-0 text-sm leading-[2.1] text-bl-body font-light">るなやさまとの取り組みは、その想いを形にした、大切なプロジェクトのひとつです。</p>
           </div>
           <div class="flex-[0_0_auto] mx-auto relative">
-            <div class="w-[min(340px,calc(100vw-96px))] aspect-[340/450] rounded-t-full bg-bl-orange overflow-hidden flex items-end justify-center">
+            <div class="w-[min(340px,calc(100vw-96px))] aspect-[340/450] rounded-t-full bg-bl-apricot overflow-hidden flex items-end justify-center">
               <div class="w-[64%] rounded-t-[24px] bg-bl-ink pt-[7px] px-[7px]">
                 <img src="/images/works/phone-runaya.jpg" alt="るなやさまのLINE画面" class="block w-full aspect-[9/15] object-cover object-top rounded-t-[18px] bg-bl-cream" />
               </div>
             </div>
-            <span class="absolute -left-[min(32px,5vw)] top-[12%] w-[min(68px,17vw)] aspect-square rounded-full bg-bl-blue"></span>
+            <span class="absolute -left-[min(32px,5vw)] top-[12%] w-[min(68px,17vw)] aspect-square rounded-full bg-bl-aqua"></span>
           </div>
         </div>
         <div class="max-w-[1080px] mx-auto mt-14 flex gap-4 items-start px-6 py-5 bg-bl-card rounded border border-bl-line">
@@ -108,7 +114,7 @@ const smallThings = [
                 <span class="text-xs font-bold tracking-[.16em] text-[#FFE6DC]">最初にお聞きした一番の悩み</span>
                 <p class="m-0 font-mincho text-[22px] leading-[1.8] font-medium">「予約を把握できていない時がある」</p>
               </div>
-              <p class="m-0 font-mincho text-[17px] leading-[2] font-medium pl-5 border-l-2 border-bl-blue">そこで、私が最初に考えたのは「きれいなLINEを作ること」ではなく、<span class="text-bl-blue">「お一人で回すお店の手間を、どう減らすか」</span>でした。</p>
+              <p class="m-0 font-mincho text-[17px] leading-[2] font-medium pl-5 border-l-2 border-bl-aqua">そこで、私が最初に考えたのは「きれいなLINEを作ること」ではなく、<span class="text-bl-blue">「お一人で回すお店の手間を、どう減らすか」</span>でした。</p>
             </div>
           </div>
         </div>
@@ -178,7 +184,7 @@ const smallThings = [
           </div>
           <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,300px),1fr))] gap-5">
             {points.map((pt) => (
-              <div class:list={['bg-bl-card rounded p-7 flex flex-col gap-3 border-t-[3px]', pt.blue ? 'border-bl-blue' : 'border-bl-orange']}>
+              <div class:list={['bg-bl-card rounded p-7 flex flex-col gap-3 border-t-[3px]', pt.blue ? 'border-bl-aqua' : 'border-bl-orange']}>
                 <span class:list={['text-xs font-bold tracking-[.16em]', pt.blue ? 'text-bl-blue' : 'text-bl-orange']}>{pt.label}</span>
                 <p class="m-0 text-sm leading-[2] text-bl-body">{pt.t}</p>
               </div>
@@ -202,7 +208,7 @@ const smallThings = [
 
       <!-- 04 これから -->
       <section class="py-[140px] px-[clamp(24px,5vw,72px)] bg-bl-blue text-white relative overflow-hidden">
-        <span class="absolute -right-[90px] -top-[90px] w-[260px] h-[260px] rounded-full bg-bl-orange"></span>
+        <span class="absolute -right-[90px] -top-[90px] w-[260px] h-[260px] rounded-full bg-bl-apricot"></span>
         <div class="max-w-[1080px] mx-auto flex flex-col gap-12 relative">
           <div class="flex gap-6 items-start pt-10 border-t-2 border-white"><span class="font-garamond text-[72px] leading-[.85] text-white">04</span><h2 class={secTitle}>これから</h2></div>
           <div class="flex flex-col gap-[22px] max-w-[760px]">
@@ -215,8 +221,8 @@ const smallThings = [
       </section>
 
       <!-- 相談 -->
-      <section class="py-[120px] px-[clamp(24px,5vw,72px)] bg-bl-orange text-white relative overflow-hidden">
-        <span class="absolute -left-20 -bottom-20 w-60 h-60 rounded-full bg-bl-blue"></span>
+      <section class="py-[120px] px-[clamp(24px,5vw,72px)] bl-soft relative overflow-hidden">
+        <span class="absolute -left-20 -bottom-20 w-60 h-60 rounded-full bg-bl-aqua"></span>
         <div class="max-w-[820px] mx-auto flex flex-col items-center gap-7 text-center relative">
           <h2 class="m-0 font-mincho text-[clamp(28px,3.6vw,38px)] leading-[1.8] font-medium tracking-[.1em]">うちのお店だと、<span class="inline-block">どうなる？</span></h2>
           <p class="m-0 text-[15px] leading-[2.2] font-light text-[#FFF3EC]">ご相談は無料です。無理な勧誘はしません。</p>
@@ -232,7 +238,7 @@ const smallThings = [
       </section>
 
       <!-- フッター -->
-      <footer class="pt-16 pb-10 px-[clamp(24px,5vw,72px)] bg-bl-blue text-white">
+      <footer class="pt-16 pb-10 px-[clamp(24px,5vw,72px)] bl-soft">
         <div class="max-w-[1080px] mx-auto flex flex-wrap justify-between gap-10">
           <div class="flex flex-col gap-4">
             <span class="text-[13px] font-medium tracking-[.42em]">BLOOM LINK</span>

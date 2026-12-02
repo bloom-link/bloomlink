@@ -83,7 +83,7 @@ const leadCls = 'm-0 font-mincho text-[19px] leading-[1.9] font-medium';
 const lineList = 'm-0 p-0 list-none flex flex-col border-t border-bl-line';
 const lineItem = 'py-3.5 border-b border-bl-line text-sm leading-[1.9] text-bl-body font-light';
 const dotItem = 'flex gap-2.5 text-[13px] leading-[1.9] text-bl-body';
-const dot = 'w-[5px] h-[5px] rounded-full bg-bl-blue mt-[11px] shrink-0';
+const dot = 'w-[5px] h-[5px] rounded-full bg-bl-aqua mt-[11px] shrink-0';
 const jireiBtn = 'self-start text-[13px] font-bold tracking-[.1em] text-white bg-bl-orange no-underline px-6 py-3.5 rounded-full transition-colors hover:bg-bl-ink';
 ---
 
@@ -96,6 +96,12 @@ const jireiBtn = 'self-start text-[13px] font-bold tracking-[.1em] text-white bg
       name="description"
       content="予約システム＆お客様一覧、本日の営業・おすすめ、お客さま向けのセルフチェック、スマホ秘書。オーナーさんの毎日の手間を、LINEで減らします。"
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="できること｜Bloom Link" />
+    <meta property="og:description" content="予約システム＆お客様一覧、本日の営業・おすすめ、お客さま向けのセルフチェック、スマホ秘書。オーナーさんの毎日の手間を、LINEで減らします。" />
+    <meta property="og:url" content="https://bloomlink.bloomlink-01.workers.dev/dekiru/" />
+    <meta property="og:image" content="https://bloomlink.bloomlink-01.workers.dev/images/ogp.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -131,17 +137,17 @@ const jireiBtn = 'self-start text-[13px] font-bold tracking-[.1em] text-white bg
             </p>
             <nav class="flex flex-wrap gap-2.5">
               {jump.map((j) => (
-                <a href={j.href} class="dk-chip flex gap-2 items-baseline text-[13px] font-medium text-bl-ink no-underline border border-[#C9BCA9] rounded-full px-[18px] py-2.5 transition-colors">
+                <a href={j.href} class="dk-chip flex gap-2 items-baseline text-[13px] font-medium text-bl-ink no-underline border border-[#CFC8BE] rounded-full px-[18px] py-2.5 transition-colors">
                   <span class="font-garamond text-base text-bl-blue">{j.n}</span>{j.label}
                 </a>
               ))}
             </nav>
           </div>
           <div class="shrink-0 mx-auto relative">
-            <div class="w-[min(360px,calc(100vw-96px))] aspect-[360/480] rounded-t-[999px] bg-bl-orange relative overflow-hidden">
+            <div class="w-[min(360px,calc(100vw-96px))] aspect-[360/480] rounded-t-[999px] bg-bl-apricot relative overflow-hidden">
               <img src="/images/top/hand-phone_white.png" alt="Bloom Linkのスマホを持つ手" class="absolute left-1/2 -translate-x-[44%] top-[12.4%] h-[93.1%] max-w-none" />
             </div>
-            <span class="absolute -left-[min(36px,5vw)] top-[14%] w-[min(72px,18vw)] aspect-square rounded-full bg-bl-blue"></span>
+            <span class="absolute -left-[min(36px,5vw)] top-[14%] w-[min(72px,18vw)] aspect-square rounded-full bg-bl-aqua"></span>
           </div>
         </div>
       </section>
@@ -172,7 +178,7 @@ const jireiBtn = 'self-start text-[13px] font-bold tracking-[.1em] text-white bg
       <!-- 03 できること① 予約システム＆お客様一覧 -->
       <section id="f1" class="py-24 md:py-[140px] px-[clamp(24px,5vw,72px)]">
         <div class="max-w-[1080px] mx-auto flex flex-col gap-14">
-          <div class="flex gap-6 items-start pt-10 border-t-2 border-bl-blue">
+          <div class="flex gap-6 items-start pt-10 border-t-2 border-bl-aqua">
             <span class={`${numCls} text-bl-orange`}>01</span>
             <div class="flex flex-col gap-2.5">
               <span class="text-xs font-medium tracking-[.2em] text-bl-blue">できること①</span>
@@ -220,7 +226,7 @@ const jireiBtn = 'self-start text-[13px] font-bold tracking-[.1em] text-white bg
       <!-- 04 できること② 本日の営業・おすすめ -->
       <section id="f2" class="py-24 md:py-[140px] px-[clamp(24px,5vw,72px)] bg-bl-cream2">
         <div class="max-w-[1080px] mx-auto flex flex-col gap-14">
-          <div class="flex gap-6 items-start pt-10 border-t-2 border-bl-blue">
+          <div class="flex gap-6 items-start pt-10 border-t-2 border-bl-aqua">
             <span class={`${numCls} text-bl-orange`}>02</span>
             <div class="flex flex-col gap-2.5">
               <span class="text-xs font-medium tracking-[.2em] text-bl-blue">できること②</span>
@@ -232,7 +238,7 @@ const jireiBtn = 'self-start text-[13px] font-bold tracking-[.1em] text-white bg
               <p class={leadCls}>「営業中」「臨時休業」「満席」を、ボタン1つで切りかえ。</p>
               <p class="m-0 text-sm leading-[2.1] text-bl-body font-light">お客さまはLINEから、いつでも今日の様子を見られます。<br />「今日やってますか？」のお問い合わせが、減るかもしれません。</p>
             </div>
-            <div class="flex-[1_1_420px] h-[440px] rounded-t-[999px] bg-bl-orange relative overflow-hidden flex justify-center items-end gap-4 px-5">
+            <div class="flex-[1_1_420px] h-[440px] rounded-t-[999px] bg-bl-apricot relative overflow-hidden flex justify-center items-end gap-4 px-5">
               <div class="w-[min(190px,42%)] rounded-t-3xl bg-bl-ink px-1.5 pt-1.5 translate-y-4">
                 <img src="/images/dekiru/status-admin.png" alt="本日の営業状況 切りかえ画面（お店側）" loading="lazy" class="block w-full h-[320px] object-cover object-top rounded-t-[18px] bg-bl-cream" />
               </div>
@@ -266,7 +272,7 @@ const jireiBtn = 'self-start text-[13px] font-bold tracking-[.1em] text-white bg
       <!-- 05 できること③ お客さま向けのセルフチェック（見本では「違和感レベルチェック」。トップに合わせて名前をそろえた・2026/11/3） -->
       <section id="f3" class="py-24 md:py-[140px] px-[clamp(24px,5vw,72px)]">
         <div class="max-w-[1080px] mx-auto flex flex-col gap-14">
-          <div class="flex gap-6 items-start pt-10 border-t-2 border-bl-blue">
+          <div class="flex gap-6 items-start pt-10 border-t-2 border-bl-aqua">
             <span class={`${numCls} text-bl-orange`}>03</span>
             <div class="flex flex-col gap-2.5">
               <span class="text-xs font-medium tracking-[.2em] text-bl-blue">できること③</span>
@@ -275,7 +281,7 @@ const jireiBtn = 'self-start text-[13px] font-bold tracking-[.1em] text-white bg
           </div>
           <div class="flex flex-wrap gap-x-16 gap-y-12 items-center">
             <div class="shrink-0 mx-auto flex flex-col gap-3.5 items-center">
-              <div class="w-[min(300px,calc(100vw-96px))] aspect-[300/400] rounded-t-[999px] bg-bl-blue flex items-end justify-center overflow-hidden">
+              <div class="w-[min(300px,calc(100vw-96px))] aspect-[300/400] rounded-t-[999px] bg-bl-aqua flex items-end justify-center overflow-hidden">
                 <div class="w-[60%] h-[78%] rounded-t-[22px] bg-bl-ink px-1.5 pt-1.5">
                   <!-- 動いているところ：LINEからチェックを開いて、5問に答えて、結果が出るまで（2026/11/4。音なし・くり返し） -->
                   <video
@@ -313,7 +319,7 @@ const jireiBtn = 'self-start text-[13px] font-bold tracking-[.1em] text-white bg
 
       <!-- 06 できること④ スマホ秘書 -->
       <section id="f4" class="py-24 md:py-[140px] px-[clamp(24px,5vw,72px)] bg-bl-blue text-white relative overflow-hidden">
-        <span class="absolute -right-[90px] -top-[90px] w-[260px] h-[260px] rounded-full bg-bl-orange"></span>
+        <span class="absolute -right-[90px] -top-[90px] w-[260px] h-[260px] rounded-full bg-bl-apricot"></span>
         <div class="max-w-[1080px] mx-auto flex flex-col gap-14 relative">
           <div class="flex gap-6 items-start pt-10 border-t-2 border-white">
             <span class={`${numCls} text-white`}>04</span>
@@ -363,8 +369,8 @@ const jireiBtn = 'self-start text-[13px] font-bold tracking-[.1em] text-white bg
       </section>
 
       <!-- 07 相談 -->
-      <section class="py-24 md:py-[140px] px-[clamp(24px,5vw,72px)] bg-bl-orange text-white relative overflow-hidden">
-        <span class="absolute -left-20 -bottom-20 w-[240px] h-[240px] rounded-full bg-bl-blue"></span>
+      <section class="py-24 md:py-[140px] px-[clamp(24px,5vw,72px)] bl-soft relative overflow-hidden">
+        <span class="absolute -left-20 -bottom-20 w-[240px] h-[240px] rounded-full bg-bl-aqua"></span>
         <div class="max-w-[820px] mx-auto flex flex-col items-center gap-7 text-center relative">
           <h2 class="m-0 font-mincho text-[clamp(28px,3.6vw,38px)] leading-[1.8] font-medium tracking-[.1em]">「うちのお店だと、何ができる？」</h2>
           <p class="m-0 text-[15px] leading-[2.2] font-light text-[#FFF3EC]">それを一緒に考えるのが、無料相談です。<br />無理におすすめすることはありません。</p>
@@ -378,7 +384,7 @@ const jireiBtn = 'self-start text-[13px] font-bold tracking-[.1em] text-white bg
       </section>
 
       <!-- フッター -->
-      <footer class="pt-16 pb-10 px-[clamp(24px,5vw,72px)] bg-bl-blue text-white">
+      <footer class="pt-16 pb-10 px-[clamp(24px,5vw,72px)] bl-soft">
         <div class="max-w-[1080px] mx-auto flex flex-wrap justify-between gap-10">
           <div class="flex flex-col gap-4">
             <span class="text-[13px] font-medium tracking-[.42em]">BLOOM LINK</span>
@@ -429,9 +435,9 @@ const jireiBtn = 'self-start text-[13px] font-bold tracking-[.1em] text-white bg
 
 <style>
   .dk-chip:hover {
-    background: #2350b8;
+    background: #2F6F94;
     color: #fff;
-    border-color: #2350b8;
+    border-color: #2F6F94;
   }
   .dk-chip:hover span {
     color: #fff;

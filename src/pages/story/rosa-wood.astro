@@ -11,7 +11,7 @@ const FORM_URL =
   'https://docs.google.com/forms/d/e/1FAIpQLSdGcS_8XJYBhs24_yeaunYVr7l7Rx1rkVDlO2xls7DfjqSNWQ/viewform';
 
 const body = 'm-0 text-[15px] leading-[2.2] text-bl-body font-light';
-const secHead = 'flex gap-6 items-start pt-10 border-t-2 border-bl-blue';
+const secHead = 'flex gap-6 items-start pt-10 border-t-2 border-bl-aqua';
 const secNo = 'font-garamond text-[72px] leading-[.85] text-bl-orange';
 const secTitle = 'm-0 font-mincho text-[clamp(24px,3vw,32px)] leading-[1.6] font-medium tracking-[.1em]';
 
@@ -36,6 +36,12 @@ const flow = ['知る', '好きになる', '体験する', '安心する', '予�
       name="description"
       content="Bloom Linkが、アロマテラピーサロン ROSA WOODさまと進めてきたLINE構築の制作ストーリー。お店らしさや想いを大切にしながら、お客さまとのつながりを育てるLINEをご紹介します。"
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="制作ストーリー｜ROSA WOODさま｜Bloom Link" />
+    <meta property="og:description" content="Bloom Linkが、アロマテラピーサロン ROSA WOODさまと進めてきたLINE構築の制作ストーリー。お店らしさや想いを大切にしながら、お客さまとのつながりを育てるLINEをご紹介します。" />
+    <meta property="og:url" content="https://bloomlink.bloomlink-01.workers.dev/story/rosa-wood/" />
+    <meta property="og:image" content="https://bloomlink.bloomlink-01.workers.dev/images/ogp.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -71,12 +77,12 @@ const flow = ['知る', '好きになる', '体験する', '安心する', '予�
             <p class="m-0 text-sm leading-[2.1] text-bl-body font-light">ROSA WOODさまとの取り組みは、その想いを形にしていく、大切なプロジェクトのひとつです。</p>
           </div>
           <div class="flex-[0_0_auto] mx-auto relative">
-            <div class="w-[min(340px,calc(100vw-96px))] aspect-[340/450] rounded-t-full bg-bl-orange overflow-hidden flex items-end justify-center">
+            <div class="w-[min(340px,calc(100vw-96px))] aspect-[340/450] rounded-t-full bg-bl-apricot overflow-hidden flex items-end justify-center">
               <div class="w-[64%] rounded-t-[24px] bg-bl-ink pt-[7px] px-[7px]">
                 <img src="/images/works/rosawood-richmenu.jpg" alt="ROSA WOODさまのLINE画面" class="block w-full aspect-[9/15] object-cover object-top rounded-t-[18px] bg-bl-cream" />
               </div>
             </div>
-            <span class="absolute -left-[min(32px,5vw)] top-[12%] w-[min(68px,17vw)] aspect-square rounded-full bg-bl-blue"></span>
+            <span class="absolute -left-[min(32px,5vw)] top-[12%] w-[min(68px,17vw)] aspect-square rounded-full bg-bl-aqua"></span>
           </div>
         </div>
         <div class="max-w-[1080px] mx-auto mt-14 flex gap-4 items-start px-6 py-5 bg-bl-card rounded border border-bl-line">
@@ -96,7 +102,7 @@ const flow = ['知る', '好きになる', '体験する', '安心する', '予�
               <p class={body}>そして、その世界観に惹かれたファンの方が、すでにたくさんいらっしゃることも感じました。また、ななえさんの魅力は、発信される一つひとつの言葉にも、相手を思いやる優しさがあふれていました。</p>
             </div>
             <div class="flex-[1_1_340px] flex flex-col gap-5">
-              <div class="bg-bl-card rounded p-7 flex flex-col gap-4 border-t-[3px] border-bl-blue">
+              <div class="bg-bl-card rounded p-7 flex flex-col gap-4 border-t-[3px] border-bl-aqua">
                 <p class="m-0 text-sm leading-[2] text-bl-body">アロマを使った石けん・ハンドクリーム・バスソルトなどの手づくり。季節の恵みを楽しむ梅シロップ、お味噌づくり、あずきカイロ、玉ねぎ麹など…。</p>
                 <div class="flex flex-wrap gap-2">
                   {crafts.map((c) => <span class="text-xs px-3 py-1.5 rounded-full bg-bl-cream2">{c}</span>)}
@@ -181,7 +187,7 @@ const flow = ['知る', '好きになる', '体験する', '安心する', '予�
 
       <!-- 04 ご感想（朱色の面。お言葉は本文と同じ14pxの控えめな大きさ） -->
       <section class="py-14 px-[clamp(24px,5vw,72px)] bg-bl-orange text-white relative overflow-hidden">
-        <span class="absolute -right-[70px] -bottom-[70px] w-[220px] h-[220px] rounded-full bg-bl-blue"></span>
+        <span class="absolute -right-[70px] -bottom-[70px] w-[220px] h-[220px] rounded-full bg-bl-aqua"></span>
         <div class="max-w-[1080px] mx-auto flex flex-col gap-10 relative">
           <div class="flex gap-6 items-start pt-10 border-t-2 border-white"><span class="font-garamond text-[72px] leading-[.85] text-white">04</span><h2 class={secTitle}>ご感想</h2></div>
           <p class="m-0 text-[15px] leading-[2] font-light text-[#FFF3EC]">ご提案をお伝えした際に、こんなお言葉をいただきました。</p>
@@ -196,7 +202,7 @@ const flow = ['知る', '好きになる', '体験する', '安心する', '予�
 
       <!-- 05 納品のあと（青い面に白い箱2つ） -->
       <section class="py-[140px] px-[clamp(24px,5vw,72px)] bg-bl-blue text-white relative overflow-hidden">
-        <span class="absolute -right-[90px] -top-[90px] w-[260px] h-[260px] rounded-full bg-bl-orange"></span>
+        <span class="absolute -right-[90px] -top-[90px] w-[260px] h-[260px] rounded-full bg-bl-apricot"></span>
         <div class="max-w-[1080px] mx-auto flex flex-col gap-12 relative">
           <div class="flex gap-6 items-start pt-10 border-t-2 border-white"><span class="font-garamond text-[72px] leading-[.85] text-white">05</span><h2 class={secTitle}>納品のあと</h2></div>
           <p class="m-0 text-[15px] leading-[2.2] font-light">ROSA WOODさまのLINEは、2026年9月に納品しました。</p>
@@ -221,7 +227,7 @@ const flow = ['知る', '好きになる', '体験する', '安心する', '予�
           <h2 class="m-0 font-mincho text-[clamp(28px,3.6vw,38px)] leading-[1.8] font-medium tracking-[.1em]">うちのお店だと、<span class="inline-block text-bl-orange">どうなる？</span></h2>
           <p class="m-0 text-[15px] leading-[2.2] font-light text-bl-body">ご相談は無料です。無理な勧誘はしません。</p>
           <div class="flex flex-wrap justify-center gap-3.5 mt-2">
-            <a href={LINE_URL} class="bg-bl-blue text-white no-underline text-[15px] font-bold tracking-[.14em] px-11 py-5 rounded-full shadow-[0_10px_24px_rgba(35,80,184,.2)] transition-colors hover:bg-bl-ink">LINEで相談する</a>
+            <a href={LINE_URL} class="bg-bl-blue text-white no-underline text-[15px] font-bold tracking-[.14em] px-11 py-5 rounded-full shadow-[0_10px_24px_rgba(47,111,148,.2)] transition-colors hover:bg-bl-ink">LINEで相談する</a>
             <a href={FORM_URL} class="bg-bl-orange text-white no-underline text-[15px] font-bold tracking-[.14em] px-11 py-5 rounded-full transition-colors hover:bg-bl-ink">フォームで相談する</a>
           </div>
           <div class="flex flex-wrap justify-center gap-x-8 gap-y-3 text-[13px] tracking-[.1em] mt-2">
@@ -232,7 +238,7 @@ const flow = ['知る', '好きになる', '体験する', '安心する', '予�
       </section>
 
       <!-- フッター -->
-      <footer class="pt-16 pb-10 px-[clamp(24px,5vw,72px)] bg-bl-blue text-white">
+      <footer class="pt-16 pb-10 px-[clamp(24px,5vw,72px)] bl-soft">
         <div class="max-w-[1080px] mx-auto flex flex-wrap justify-between gap-10">
           <div class="flex flex-col gap-4">
             <span class="text-[13px] font-medium tracking-[.42em]">BLOOM LINK</span>

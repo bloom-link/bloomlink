@@ -7,8 +7,8 @@ import TierCard from './PriceTier.astro';
 
 type Tier = { rank: string; name: string; first: string; firstLabel?: string; monthly?: string; desc?: string; rec?: boolean };
 
-const ORANGE = '#EF4B23';
-const BLUE = '#2350B8';
+const ORANGE = '#F9933C';
+const BLUE = '#2F6F94';
 
 // LINE 作り切りプラン
 const tiersBuild: Tier[] = [
@@ -150,7 +150,7 @@ const footNotes = [
         </div>
 
         <!-- 構築＋配信プラン（おすすめ） -->
-        <div class="pz-card relative bg-bl-card rounded border-t-4 border-bl-blue p-[clamp(24px,4vw,36px)] pt-[52px] flex flex-col gap-5">
+        <div class="pz-card relative bg-bl-card rounded border-t-4 border-bl-aqua p-[clamp(24px,4vw,36px)] pt-[52px] flex flex-col gap-5">
           <span class="absolute -top-1 right-[clamp(20px,3vw,32px)] bg-bl-blue text-white text-xs font-bold tracking-[.14em] px-3.5 pt-2 pb-[9px] rounded-b">おすすめ</span>
           <div class="flex flex-col gap-2.5">
             <span class="font-mincho text-2xl font-medium tracking-[.1em] text-bl-blue">構築＋配信プラン</span>
@@ -183,7 +183,7 @@ const footNotes = [
 
             <h4 class="m-0 pt-2 text-sm font-bold tracking-[.06em]">見守りでやること</h4>
             <ul class="m-0 p-0 list-none flex flex-col gap-1.5">
-              {watchItems.map((it) => <li class="flex gap-2.5 text-[13px] leading-[1.9] text-bl-body"><span class="w-[5px] h-[5px] rounded-full bg-bl-blue mt-[11px] shrink-0"></span><span>{it}</span></li>)}
+              {watchItems.map((it) => <li class="flex gap-2.5 text-[13px] leading-[1.9] text-bl-body"><span class="w-[5px] h-[5px] rounded-full bg-bl-aqua mt-[11px] shrink-0"></span><span>{it}</span></li>)}
             </ul>
             <p class="m-0 text-[11px] leading-loose text-bl-sub">※見守りは6か月からのご契約です<br />※ボタン6つ以上、カードや自動の返事が多い場合はご相談ください</p>
 
@@ -223,19 +223,19 @@ const footNotes = [
             <p class="m-0 font-mincho text-[19px] leading-[1.9] font-medium tracking-[.04em]">はじめての人に、お店・会社のことが伝わるページです。</p>
             <p class="m-0 text-sm leading-[2.05] text-bl-body font-light">Instagramや検索から来た人を、LINEの友だち追加へつなぎます。</p>
             <div class="flex flex-wrap items-center gap-2.5">
-              <span class="text-xs font-medium px-3.5 py-2 rounded-full border border-[#C9BCA9] bg-bl-cream">Instagram・検索</span>
+              <span class="text-xs font-medium px-3.5 py-2 rounded-full border border-[#CFC8BE] bg-bl-cream">Instagram・検索</span>
               <span class="text-bl-faint text-sm">→</span>
               <span class="text-xs font-bold px-3.5 py-2 rounded-full bg-bl-orange text-white">紹介ページ</span>
               <span class="text-bl-faint text-sm">→</span>
               <span class="text-xs font-bold px-3.5 py-2 rounded-full bg-bl-blue text-white">LINEの友だち追加</span>
             </div>
           </div>
-          <div class="shrink-0 mx-auto w-[220px] h-[250px] rounded-t-[110px] bg-bl-orange relative flex items-end justify-center border-b border-bl-line">
+          <div class="shrink-0 mx-auto w-[220px] h-[250px] rounded-t-[110px] bg-bl-apricot relative flex items-end justify-center border-b border-bl-line">
             <div class="w-[132px] h-[216px] rounded-t-[20px] bg-bl-ink px-1.5 pt-1.5">
               <!-- 見本として、このサイト（Bloom Linkの紹介ページ）をスマホで見た画面（2026/11/4） -->
               <img src="/images/top/lp-phone.jpg" alt="Bloom Linkの紹介ページをスマホで見た画面" width="315" height="683" loading="lazy" class="block w-full h-full rounded-t-[14px] object-cover object-top bg-bl-cream" />
             </div>
-            <span class="absolute -right-3.5 top-[30px] w-10 h-10 rounded-full bg-bl-blue"></span>
+            <span class="absolute -right-3.5 top-[30px] w-10 h-10 rounded-full bg-bl-aqua"></span>
           </div>
         </div>
         <button type="button" data-pz-toggle class="pz-btn self-start w-[min(100%,340px)] bg-bl-orange text-white hover:bg-bl-blue relative z-[1]" aria-expanded="false"><span data-pz-label>料金を見る</span><span data-pz-sign class="text-xl font-light">＋</span></button>
@@ -263,7 +263,7 @@ const footNotes = [
           </div>
           <p class="m-0 text-[13px] leading-[2.05] text-bl-body font-light">キャラクターがお店・会社を紹介して、最後にLINEの友だち登録へご案内します。<br />AIで作るので、撮影はいりません。</p>
           <div class="flex flex-wrap items-center gap-2.5">
-            <span class="text-xs font-medium px-3.5 py-2 rounded-full border border-[#C9BCA9] bg-bl-cream">Instagram・サイト</span>
+            <span class="text-xs font-medium px-3.5 py-2 rounded-full border border-[#CFC8BE] bg-bl-cream">Instagram・サイト</span>
             <span class="text-bl-faint text-sm">→</span>
             <span class="text-xs font-bold px-3.5 py-2 rounded-full bg-bl-orange text-white">動画</span>
             <span class="text-bl-faint text-sm">→</span>
@@ -288,7 +288,7 @@ const footNotes = [
         </div>
 
         <!-- Instagramの動画編集 -->
-        <div class="pz-card bg-bl-card rounded border-t-4 border-bl-blue p-[clamp(24px,4vw,36px)] flex flex-col gap-5">
+        <div class="pz-card bg-bl-card rounded border-t-4 border-bl-aqua p-[clamp(24px,4vw,36px)] flex flex-col gap-5">
           <div class="flex flex-col gap-2.5">
             <span class="font-mincho text-2xl font-medium tracking-[.1em] text-bl-blue">Instagramの動画編集</span>
             <p class="m-0 font-mincho text-[17px] leading-[1.8] font-medium">撮った動画を、見てもらえるリールに。</p>
@@ -315,8 +315,8 @@ const footNotes = [
     </div>
 
     <!-- 5. スマホで回すしくみ -->
-    <div class="bg-bl-blue text-white rounded p-[clamp(28px,5vw,56px)] flex flex-col gap-8 relative overflow-hidden">
-      <span class="absolute -right-[70px] -top-[70px] w-[200px] h-[200px] rounded-full bg-bl-orange"></span>
+    <div class="bl-soft rounded p-[clamp(28px,5vw,56px)] flex flex-col gap-8 relative overflow-hidden">
+      <span class="absolute -right-[70px] -top-[70px] w-[200px] h-[200px] rounded-full bg-bl-apricot"></span>
       <div class="flex flex-col gap-3 relative max-w-[620px]">
         <h3 class="m-0 flex gap-3.5 items-baseline font-mincho text-2xl font-medium tracking-[.1em]"><span class="font-garamond text-[30px]">5.</span><span><span class="inline-block">スマホで</span><span class="inline-block">回すしくみ</span></span></h3>
         <p class="m-0 text-sm leading-loose text-white font-light">LINEとつなげて、お店・会社の毎日の作業をスマホで片づけるしくみです。<br />どれも、パソコンを開かずにスマホで使えます。</p>
@@ -352,7 +352,7 @@ const footNotes = [
           ))}
         </div>
         <ul class="m-0 p-0 list-none flex flex-col gap-1.5">
-          {toolNotes.map((it) => <li class="flex gap-2.5 text-[13px] leading-[1.9] text-bl-body"><span class="w-[5px] h-[5px] rounded-full bg-bl-blue mt-[11px] shrink-0"></span><span>{it}</span></li>)}
+          {toolNotes.map((it) => <li class="flex gap-2.5 text-[13px] leading-[1.9] text-bl-body"><span class="w-[5px] h-[5px] rounded-full bg-bl-aqua mt-[11px] shrink-0"></span><span>{it}</span></li>)}
         </ul>
         <div class="border-[1.5px] border-bl-orange rounded px-5 py-4 flex flex-wrap gap-x-3.5 gap-y-1.5 items-baseline">
           <span class="text-sm font-bold text-bl-orange">スマホ秘書のモニター募集中</span>
