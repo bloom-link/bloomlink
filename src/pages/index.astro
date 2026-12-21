@@ -7,7 +7,8 @@ import '../styles/top.css';
 import Hero from '../components/top/Hero.astro';
 import Problem from '../components/top/Problem.astro';
 import ForYou from '../components/top/ForYou.astro';
-import Campaign from '../components/top/Campaign.astro';
+// 年末キャンペーン（〜2026/12/20）は終了。また使うときはこの行と下の <Campaign /> を戻す
+// import Campaign from '../components/top/Campaign.astro';
 import Service from '../components/top/Service.astro';
 import Admin from '../components/top/Admin.astro';
 import Works from '../components/top/Works.astro';
@@ -48,7 +49,7 @@ import Reveal from '../components/Reveal.astro';
       <Hero />
       <Problem />
       <ForYou />
-      <Campaign />
+      {/* <Campaign /> 年末キャンペーン終了（2026/12/21に外した） */}
       <Service />
       <Admin />
       <Works />
